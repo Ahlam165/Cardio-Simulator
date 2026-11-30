@@ -1,2 +1,45 @@
-# Cardio-Simulator
-An interactive educational device for simulating and listening to different heart sounds
+# CARDIO-SIMULATOR
+It's a low-cost educational device designed to help medical students learn and practice identifying different heart sounds using a physical simulation model.
+The project aims to address two main challenges in medical education:
+- Limited access to real patients for practicing cardiac auscultation.
+- The high cost of commercially available medical simulators.
+By combining electronics, embedded systems, and audio playback, Cardio-Simulator aims to provide a more accessible and practical learning experience.
+
+# THE PROBLEM
+-Learning cardiac auscultation is an important part of medical education. However, students may face difficulties when trying to practice identifying different heart sounds.
+-Access to real patients for repeated practice is not always available, and commercially available heart sound simulators can be expensive which creates a gap between theoretical learning and practical training, especially for students who need more opportunities to listen to and recognize different heart sounds.
+
+# THE SOLUTION
+Cardio-Simulator is designed as an affordable, interactive heart sound simulator.
+- It allows students to select different heart sounds through a simple interface and listen to them using a regular medical stethoscope.
+- The device uses an ESP32-S3 microcontroller to control the system, an OLED display for navigation, and an audio playback module connected to an internal speaker.
+- The speaker is positioned inside the physical model, allowing students to place their stethoscope on a designated listening point and hear the selected sound.
+The goal is to create a reusable educational tool that makes practicing cardiac auscultation more accessible.
+
+# HOW IT WORKS:
+1- *Power On: The user switches on the device.
+2- Select a Heart Sound: The user navigates through the available heart sounds using the navigation button.
+3- Confirm Selection: The user presses the second button to confirm their choice.
+4- Listen: The user places their medical stethoscope on the designated listening point on the model and listens to the selected heart sound.
+
+# PCB COMPONENTS:
+
+- The Cardio-Simulator PCB includes the following electronic components:
+Component: Quantity
+
+ESP32-S3-WROOM-1: 1
+TPS62162DSG Voltage Regulator: 1
+DFPlayer Mini: 1
+1.3-inch OLED Display Connector: 1
+Push Buttons: 2
+Power Switch: 1
+5.1 kΩ Resistors: 2
+10 kΩ Resistors: 2
+1 kΩ Resistor: 1
+100 nF Capacitors: 3
+10 µF Capacitors: 2
+22 µF Capacitor: 1
+1000 µF Capacitor: 1
+Polyfuse: 1
+USB-C Receptacle (USB 2.0, 16-pin): 1
+2.2 µH Inductor: 1

@@ -54,3 +54,7 @@ The current GPIO mapping follows the KiCad schematic:
 - Play button: GPIO 5
 - DFPlayer TX connection: GPIO 17
 - DFPlayer RX connection: GPIO 18
+
+# ENCLOSURE DESIGN
+
+The Cardio-Simulator will use a simple cube-shaped enclosure inspired by the "magma cube" from Minecraft. The main body is planned to be approximately 150 × 150 × 150 mm, with a removable rear panel so the internal electronics can be installed and serviced easily. The front of the enclosure will include a circular recessed acoustic area with small holes, where the user's stethoscope can be placed directly over the speaker. The OLED display and two control buttons will be located on the lower front section, while a USB-C opening will be placed on the right side for power. The enclosure will be made locally from lightweight wood or strong cardboard rather than 3D printed. Its final dimensions and openings will be adjusted after measuring the physical components.

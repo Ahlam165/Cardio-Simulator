@@ -43,3 +43,14 @@ Power Switch: 1
 Polyfuse: 1
 USB-C Receptacle (USB 2.0, 16-pin): 1
 2.2 µH Inductor: 1
+
+# FIRMWARE
+The firmware is included as an untested design-stage prototype. It is intended to control the ESP32-S3, OLED display, two push buttons, and DFPlayer Mini after the PCB is assembled.
+
+The current GPIO mapping follows the KiCad schematic:
+- OLED SDA: GPIO 8
+- OLED SCL: GPIO 9
+- Navigation button: GPIO 4
+- Play button: GPIO 5
+- DFPlayer TX connection: GPIO 17
+- DFPlayer RX connection: GPIO 18

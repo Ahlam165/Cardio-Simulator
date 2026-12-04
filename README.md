@@ -59,6 +59,23 @@ The current GPIO mapping follows the KiCad schematic:
 
 The Cardio-Simulator will use a simple cube-shaped enclosure inspired by the "magma cube" from Minecraft. The main body is planned to be approximately 150 × 150 × 150 mm, with a removable rear panel so the internal electronics can be installed and serviced easily. The front of the enclosure will include a circular recessed acoustic area with small holes, where the user's stethoscope can be placed directly over the speaker. The OLED display and two control buttons will be located on the lower front section, while a USB-C opening will be placed on the right side for power. The enclosure will be made locally from lightweight wood or strong cardboard rather than 3D printed. Its final dimensions and openings will be adjusted after measuring the physical components.
 
+# AUDIO FILES
+
+The CardioSimulator uses four MP3 heart-sound files with the DFPlayer Mini:
+
+- `mp3/0001.mp3` — Normal Heart Beats
+- `mp3/0002.mp3` — Aortic Stenosis
+- `mp3/0003.mp3` — Atrial Fibrillation (AFib)
+- `mp3/0004.mp3` — Mitral Regurgitation Murmur
+
+The audio files are included for educational and demonstration purposes.
+The DFPlayer Mini reads the files from the `mp3` folder on the microSD card. The files must keep their four-digit names:
+
+- `0001.mp3`
+- `0002.mp3`
+- `0003.mp3`
+- `0004.mp3`
+
 <img width="1600" height="900" alt="sch photo" src="https://github.com/user-attachments/assets/da8da1d4-5d70-4954-8465-f22a13a2ef7e" />
 
 <img width="1600" height="900" alt="pcb photo" src="https://github.com/user-attachments/assets/94b13f0a-4fa8-4960-a096-b230d3066668" />

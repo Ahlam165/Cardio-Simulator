@@ -31,20 +31,35 @@ The goal is to create a reusable educational tool that makes practicing cardiac 
 Component: Quantity
 
 ESP32-S3-WROOM-1: 1
+
 TPS62162DSG Voltage Regulator: 1
+
 DFPlayer Mini: 1
+
 1.3-inch OLED Display Connector: 1
+
 Push Buttons: 2
+
 Power Switch: 1
+
 5.1 kΩ Resistors: 2
+
 10 kΩ Resistors: 2
+
 1 kΩ Resistor: 1
+
 100 nF Capacitors: 3
+
 10 µF Capacitors: 2
+
 22 µF Capacitor: 1
+
 1000 µF Capacitor: 1
+
 Polyfuse: 1
+
 USB-C Receptacle (USB 2.0, 16-pin): 1
+
 2.2 µH Inductor: 1
 
 # FIRMWARE

@@ -18,8 +18,11 @@ The goal is to create a reusable educational tool that makes practicing cardiac 
 
 # HOW IT WORKS:
 1- Power On: The user switches on the device.
+
 2- Select a Heart Sound: The user navigates through the available heart sounds using the navigation button.
+
 3- Confirm Selection: The user presses the second button to confirm their choice.
+
 4- Listen: The user places their medical stethoscope on the designated listening point on the model and listens to the selected heart sound.
 
 # PCB COMPONENTS:

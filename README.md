@@ -94,6 +94,6 @@ The DFPlayer Mini reads the files from the `mp3` folder on the microSD card. The
 - `0003.mp3`
 - `0004.mp3`
 
-<img width="1315" height="900" alt="1" src="https://github.com/user-attachments/assets/7a48b937-f71c-42bf-b97a-e75dc57b1f53" />
-<img width="1600" height="900" alt="3" src="https://github.com/user-attachments/assets/d9260479-7ad6-4211-bf02-f2655c9156e0" />
-<img width="1504" height="1148" alt="2" src="https://github.com/user-attachments/assets/50bf730b-a524-430e-930d-0b4ad4d0cdb9" />
+<img width="943" height="628" alt="Screenshot 2026-12-14 235249" src="https://github.com/user-attachments/assets/6ce0b268-1ca7-48ac-9f33-8771addf466c" />
+<img width="863" height="678" alt="Screenshot 2026-12-15 000224" src="https://github.com/user-attachments/assets/50a67913-adf5-453f-94c0-ff30346c6ebd" />
+<img width="1025" height="566" alt="Screenshot 2026-12-15 000146" src="https://github.com/user-attachments/assets/80cc8783-3563-4449-ab7f-257421406310" />
